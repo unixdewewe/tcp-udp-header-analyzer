@@ -1,0 +1,2 @@
+# Optional: required only when using --iface with --backend scapy
+scapy>=2.5.0
